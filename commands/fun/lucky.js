@@ -8,7 +8,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName(`${commandName}`).setDescription(`Veja o quão ${commandName} você é`),
 	async execute(interaction) {
 		// Anime gifs
-		const gifs = [];
+		const gifs = ['https://cdn.discordapp.com/attachments/1583917709689622608/1583917766321242222/13025.gif?ex=6b2821df&is=6b26d05f&hm=a93b58f89bda41fa1b8f1212a1d7068ac48c35142624bcc0109aac296eda5132&', 'https://cdn.discordapp.com/attachments/1583917709689622608/1583917766660984954/ea548b6de4a49f3875d7f733a5676a94.gif?ex=6b2821df&is=6b26d05f&hm=25785eb64b4dd9d8ec26c603d6ed4867e2f0f1533ee68cabc82b6058d3d61253&', 'https://cdn.discordapp.com/attachments/1583917709689622608/1583917767088808110/images.jpg?ex=6b2821df&is=6b26d05f&hm=0ac186db29208f8dd897e69cb30c8c907fe2ac8c6eb285501837b83a14a0a23c&', 'https://cdn.discordapp.com/attachments/1583917709689622608/1583917767751376956/96ec47dcb94abeb01fe46d61ff7a6cb6.gif?ex=6b2821df&is=6b26d05f&hm=12c7845339dd7fdd40e9d9e250d1a76e841a614a0d7dc96a0bc7d66c14535dbd&'];
 
 		// Get a random gif
 		const randomGif = gifs[Math.floor(Math.random() * gifs.length)];
