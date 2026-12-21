@@ -29,6 +29,9 @@ module.exports = {
 		// Treatments
 		const treatments = ['3 doses de realidade por dia.', 'Evitar espelhos por tempo prolongado.', 'Permanecer longe de discussões na internet.', 'Tomar vergonha na cara após cada refeição.', 'Suspender imediatamente o uso de redes sociais.', 'Consumir bom senso a cada 8 horas.', 'Ficar 24 horas sem falar besteira.', 'Receber uma dose diária de humildade.', 'Evitar contato com pessoas que reforcem suas ilusões.', 'Praticar exercícios de raciocínio por pelo menos 15 minutos.', 'Realizar uma autocrítica completa e sem interrupções.', 'Tomar dois litros de água e três litros de juízo.', 'Abandonar temporariamente a internet por recomendação médica.', 'Fazer terapia com um espelho e aceitar a realidade.', 'Permanecer sob supervisão de alguém com bom senso.', 'Evitar tomar decisões sem consultar um adulto responsável.', 'Dormir por 8 horas e parar de inventar problemas.', 'Receber uma injeção de humildade imediatamente.', 'Reiniciar o cérebro e tentar novamente.', 'Fazer uma pausa de 30 dias da própria personalidade.', 'Proibido pensar sem acompanhamento profissional.', 'Aplicar uma dose de inteligência diretamente na testa.', 'Realizar manutenção preventiva nos neurônios.', 'Ficar em observação até apresentar sinais de evolução.', 'Infelizmente, apenas um milagre poderá ajudar.', 'Encaminhamento imediato para o departamento de casos perdidos.', 'Tratamento experimental desenvolvido exclusivamente para este paciente.', 'Evitar qualquer atividade que envolva o uso de dois neurônios simultaneamente.', 'Tomar uma cápsula de silêncio antes de cada conversa.', 'Aguardar uma nova atualização de personalidade.'];
 
+		// Nurse gifs
+		const nurses = ['https://cdn.discordapp.com/attachments/1584564039449710612/1584564084106469386/Omake_Gif_Anime_-_Senryuu_Shoujo_-_Episode_7_-_Koto_Nurse_Gets_Ready.gif?ex=6b2a7bcd&is=6b292a4d&hm=5d37c85afbc68947939b3958fed7d195160286e8ae73b700e244aeb16afeb6c4&', 'https://cdn.discordapp.com/attachments/1584564039449710612/1584564084471369788/35a89293f604061922de0e6253484c1c.gif?ex=6b2a7bcd&is=6b292a4d&hm=40d17ad4f24c1da9325a7b787df151d8a8739ffc8210c33ce35838faac5daa86&', 'https://cdn.discordapp.com/attachments/1584564039449710612/1584564084810973346/nqTk68S.gif?ex=6b2a7bcd&is=6b292a4d&hm=77b05cf2cdbbe90bde10b5663c0d23f025bb33864dbc250c701d2274259cce33&'];
+
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: `Paciente:\n${interaction.user.globalName}`,
@@ -39,8 +42,9 @@ module.exports = {
 		embed
 		.setThumbnail(`${interaction.user.displayAvatarURL({extension: 'png', size: 1024})}`)
 		.addFields({
-			name: '**📋 Dados do paciente:**', value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Condição:**\n${randomArrayItem(diagnoses)} (${randomArrayItem(severities)})\n\n**🔬 Laudo médico:**\n• ${randomArrayItem(medicalReports)}\n\n**💊 Tratamento**\n• ${randomArrayItem(treatments)}`
+			name: '**📋 Dados do paciente:**', value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Condição:**\n• ${randomArrayItem(diagnoses)} (${randomArrayItem(severities)})\n\n**🔬 Laudo médico:**\n• ${randomArrayItem(medicalReports)}\n\n**💊 Tratamento:**\n• ${randomArrayItem(treatments)}`
 		})
+		.setImage(randomArrayItem(nurses))
 		.setFooter({
 			text: 'Agatha Medical Center ©'
 			//iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
