@@ -35,7 +35,7 @@ module.exports = {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: `Paciente:\n${interaction.user.globalName}`,
-			desc: 'Diagnóstico: **Dr.Agatha**'
+			desc: 'Diagnóstico: **Dra.Agatha**'
 		});
 
 		// Aditional itens to embed
