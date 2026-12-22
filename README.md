@@ -1,93 +1,52 @@
-## 👑 Javascript discord Bot (PT-BR)
-> Official bot of the my Discord server.  
-> Built to apply and improve JavaScript skills using Node.js and Discord.js.
+## Agatha Bot 💜
+Agatha is a feature-rich Discord bot designed to bring entertainment, interaction and personality to Discord communities.
 
-## 📌 About The Project
-This Bot is a fully custom Discord bot developed from scratch for the my server.
+Built with JavaScript and Discord.js, Agatha combines interactive commands, playful experiences and community-focused features into a single bot.
 
-The main goals of this project are:
+## ✨ Features
+- Fun Commands — Unique commands designed for entertainment and interaction.
+- Interactive Components — Buttons, modals and dynamic Discord interfaces.
+- Anime Interactions — Anime-related content, GIFs and fun interactions.
+- User Profiles — Personalized experiences for community members.
+- Embeds — Stylish and dynamic messages.
+- Custom Components System — A modular system for creating and managing Discord components.
+- API Integration — Connects with external services to expand its functionality.
 
-- Practice real-world JavaScript
-- Improve backend logic and architecture
-- Learn event-driven systems
-- Build scalable command handlers
-- Structure projects professionally
-- Experiment and evolve as a developer
+## 🛠️ Technologies
+- JavaScript
+- Node.js
+- Discord.js v14
+- Discord REST API
 
-This project focuses not only on features, but also on code quality, structure, and long-term scalability.
-
-## 🚀 Technologies Used
-- Node.js  
-- Npm  
-- Discord.js  
-- Modular command & event architecture  
-
-## 🧠 Current / Planned Features
-- [x] Automatic logs
-- [ ] Persistent log
-- [x] Basic command handler
-- [x] Event handler system
-- [x] Slash commands
-- [ ] Fun commands
-- [ ] Leveling system
-- [ ] Economy system
-- [ ] Moderation system
-- [ ] Database integration (future)
-
-Structured in a modular way to ensure scalability and easy maintenance.
-
-<!--
-## 📜 Command Structure
-```js
-// This module.exports is how you export data in Node.js so that you can require() it in other files
-const { SlashCommandBuilder } = require('discord.js');
-
-module.exports = {
-    // At a minimum, the definition of a slash command must have a name and a description
-	data: new SlashCommandBuilder().setName('commandname').setDescription('Command description!'),
-
-	// The simplest way to acknowledge and respond to an interaction is the interaction.reply() method
-	async execute(interaction) {
-		await interaction.reply('Response!');
-	}
-};
-```
--->
-
-## ⚙️ How To Run The Project
-```shell
-1 Clone the repository:
-- git clone [repo link]
-
-2 Open project:
-- cd [repo-name]
-
-3 Install dependencies:
-- npm install
-
-4 Configure your bot token and id on .env:
-TOKEN=token_here
-CLIENT_ID=bot_id_here
-
-5 Run:
-npm run start
+## 📁 Project Structure
+```text
+Agatha/
+├── commands/
+├── components/
+│   ├── customComponents/
+│   └── componentsRouter.js
+├── events/
+├── structures/
+├── utils/
+├── deploy-commands.js
+├── index.js
+└── package.json
 ```
 
-## 🎯 Project Purpose
-``Bot represents``:
-- **Practical JavaScript experience**
-- **Clean architecture learning**
-- **Real Discord API interaction**
-- **A foundation for more advanced projects**
-- **Continuous improvement as a developer**
+## 💜 Agatha Ecosystem
+Agatha is part of a growing ecosystem of projects designed to expand her presence beyond Discord.
 
-## 🏗️ Future Plans
-- **Web dashboard**
-- **API integrations**
-- **Structured database system**
-- **Advanced community tools**
-- **Production-ready deployment**
+- Agatha Website — Her official website and community hub.
+- Agatha API — A REST API providing bot statistics, information and integrations.
 
-## 👨💻 Developer
-### ``fehzitu`` 💚
-Developer focused on continuous growth and real-world experience
+## 🔮 Future Improvements
+- New interactive commands.
+- Expanded community features.
+- More external API integrations.
+- Additional customization options.
+- New experiences for Discord communities.
+
+## 💜 About
+Agatha was created to make Discord communities more interactive, entertaining and enjoyable.
+
+More than just a bot, Agatha is an ongoing project built with creativity, JavaScript and a little bit of love ❤️
