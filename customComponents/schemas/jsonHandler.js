@@ -7,7 +7,7 @@ function check(type, item) {
 	// Falsy check
 	if (!type || !item) return console.log('Faltando "type" ou "path" no json checker');
 
-	// Path system type
+	// Path type system
 	if (type == 'file') {
 		// Get file path
 		const filePath = path.join(__dirname, `../../${item}.json`);
@@ -25,7 +25,27 @@ function check(type, item) {
 	};
 };
 
-function save() {};
+function save(type, item, data) {
+	// Falsy check
+	if (!type || !item) return console.log('Faltando "type" ou "path" no json checker');
+
+	// Path type system
+	if (type == 'file') {
+		// Get file path
+		const filePath = path.join(__dirname, `../../${item}.json`);
+
+		// Create file
+		return fs.writeFileSync(filePath, JSON.stringify(data?? 'empty file', null, 4));
+	} else if (type == 'folder') {
+		// Get folder path
+		const filePath = path.join(__dirname, `../../${item}`);
+
+		// Create folder
+		return fs.mkdirSync(folder, { recursive: true });
+	} else{
+		return console.log('Tipo inválido no parmetro! Use "file" ou "folder"');
+	};
+};
 
 function load() {};
 
