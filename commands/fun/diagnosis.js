@@ -19,10 +19,6 @@ module.exports = {
 		// Severities
 		const severities = ['Leve', 'Moderada', 'Preocupante', 'Grave', 'Muito grave', 'Crítica', 'Extremamente crítica', 'Terminal', 'Irreversível', 'Além da compreensão médica'];
 
-		// Mentalidade
-
-		// Sanidade
-
 		// Medical reports array
 		const medicalReports = ['Paciente apresenta sinais claros de que precisa urgentemente rever suas escolhas de vida.', 'Os exames foram inconclusivos. Até os equipamentos desistiram de entender o paciente.', 'Foi identificado um comportamento extremamente questionável em ambiente social.', 'O paciente demonstra uma resistência preocupante à utilização do bom senso.', 'Após uma análise detalhada, recomendamos que o paciente evite tomar decisões sozinho.', 'A situação é tão delicada que nossa equipe médica solicitou férias.', 'Foram encontrados indícios de atividade cerebral, mas nada que pudesse ser confirmado.', 'O paciente apresenta sintomas de quem acredita ser o personagem principal da realidade.', 'Recomendamos acompanhamento profissional e, principalmente, supervisão de um adulto.', 'O quadro apresenta características raras, geralmente encontradas em indivíduos sem salvação.', 'A equipe médica chegou a um consenso: não sabemos o que está acontecendo.', 'O paciente foi orientado a permanecer longe de computadores e de suas próprias ideias.', 'Os resultados indicam uma concentração alarmante de decisões questionáveis.', 'Não existe tratamento conhecido. A ciência ainda está tentando compreender o fenômeno.', 'O paciente apresenta uma capacidade extraordinária de decepcionar expectativas.', 'A situação exige atenção imediata, embora nossa equipe prefira não se envolver.', 'Foi detectado um nível de autoestima incompatível com a realidade observada.', 'O paciente demonstra sinais de que sua última atualização de personalidade falhou.', 'Recomendamos repouso, hidratação e uma completa revisão de suas amizades.', 'O diagnóstico foi confirmado após o paciente abrir a boca.', 'Os exames apontam uma grave incompatibilidade com o funcionamento da sociedade.', 'O paciente encontra-se em estado avançado de falta de noção.', 'A medicina não possui respostas para esse caso. Boa sorte aos familiares.', 'Após diversas tentativas, conseguimos identificar o problema: o próprio paciente.', 'Recomendamos isolamento temporário para preservação da saúde mental dos demais.'];
 
@@ -46,8 +42,8 @@ module.exports = {
 		})
 		.setImage(randomArrayItem(nurses))
 		.setFooter({
-			text: 'Agatha Medical Center ©'
-			//iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
+			text: 'Agatha Medical Center ©',
+			iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
 		});
 
 		// Response
