@@ -44,7 +44,7 @@ module.exports = {
 		.setImage(randomArrayItem(nurses))
 		.setFooter({
 			text: 'Agatha Medical Center ©',
-			iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
+			iconURL: 'https://cdn.discordapp.com/attachments/1582574834481631362/1586588168969388074/medicine.gif?ex=6b31d8e0&is=6b308760&hm=b9f2b598191ad96765724e1cf3bc145f8eb58646cd34fb95875e28d6ff7a00f5&'
 		});
 
 		// Response
