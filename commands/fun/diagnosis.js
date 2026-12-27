@@ -39,7 +39,7 @@ module.exports = {
 		embed
 		.setThumbnail(`${interaction.user.displayAvatarURL({extension: 'png', size: 1024})}`)
 		.addFields({
-			name: '**📋 Dados do paciente:**', value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Condição:**\n• ${randomArrayItem(diagnoses)} (${randomArrayItem(severities)}).\n\n**🔬 Laudo médico:**\n• ${randomArrayItem(medicalReports)}.\n\n**💊 Tratamento:**\n• ${randomArrayItem(treatments)}.`
+			name: '**📋 Dados do paciente:**', value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Condição:**\n• ${randomArrayItem(diagnoses)} (${randomArrayItem(severities)}).\n\n**🔬 Laudo médico:**\n• ${randomArrayItem(medicalReports)}\n\n**💊 Tratamento:**\n• ${randomArrayItem(treatments)}`
 		})
 		.setImage(randomArrayItem(nurses))
 		.setFooter({
