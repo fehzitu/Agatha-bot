@@ -13,6 +13,7 @@ module.exports = {
 		function randomArrayItem(array) {
 			return array[Math.floor(Math.random() * array.length)];
 		};
+
 		// Diagnoses
 		const diagnoses = ['Síndrome de protagonista', 'Carência crônica', 'Delírio de grandeza', 'Síndrome do NPC', 'Dependência de atenção', 'Inteligência reversa', 'Insanidade digital', 'Ego inflamatório', 'Amnésia seletiva', 'Caso perdido', 'Complexo de superioridade', 'Deficiência de bom senso', 'Síndrome de Peter Pan', 'Paranoia social', 'Obsessão por validação', 'Personalidade questionável', 'Excesso de confiança', 'Instabilidade comportamental', 'Síndrome de vilão', 'Distúrbio de protagonismo', 'Ausência de neurônios ativos', 'Crise existencial permanente', 'Dependência de dopamina', 'Síndrome do personagem secundário', 'Falência de personalidade'];
 
@@ -31,7 +32,7 @@ module.exports = {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: `Paciente:\n${interaction.user.globalName}`,
-			desc: 'Diagnóstico: **Dra.Agatha**'
+			desc: '**Doutor(a): Dra.Agatha**'
 		});
 
 		// Aditional itens to embed
