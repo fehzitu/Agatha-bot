@@ -45,6 +45,7 @@ module.exports = {
 	    await interaction.reply({
 	    	embeds: [embed]
 	    });
+
 	    await interaction.followUp(`😞 ** ${phrase}**`);
 	}
 };
