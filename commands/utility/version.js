@@ -5,7 +5,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('versão').setDescription('『 ⚙️ 』Mostra a versão da Agatha'),
 	async execute(interaction) {
 		// Create our default embed
-		const embed = interaction.client.components.createEmbed();
+		const embed = interaction.client.components.createEmbed('default');
 
 		// Default row
 		const row = interaction.client.components.createButtonRow('default');
