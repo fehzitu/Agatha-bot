@@ -31,6 +31,6 @@ module.exports = {
 	    const val = randomNumber(50, 15000);
 
 	    // Extra phrase
-	    await interaction.followUp(`**✅️ Status: Ativo\n💰 Seu saldo: R$${val}\n💸 Disponivel: R$${val - (val / 4)}\n💳 Método: Pix\n\n🔗 Link pro saque:『 ||https://agatha-site.onrender.com|| 』\n\n🔒 Chave do saque:\n『 ||${crypto.randomUUID()}|| 』**`);
+	    await interaction.followUp(`**✅️ Status: Ativo\n💰 Seu saldo: R$${val}\n💸 Disponivel: R$${val - (val / 4)}\n💳 Método: Pix\n\n🔗 Link pro saque:\n『 ||https://agatha-site.onrender.com|| 』\n\n🔒 Chave do saque:\n『 ||${crypto.randomUUID()}|| 』**`);
 	}
 };
