@@ -47,7 +47,19 @@ function save(type, item, data) {
 	};
 };
 
-function load() {};
+function load(file) {
+	// Get file path
+	const filePath = path.join(__dirname, `../../${file}.json`);
+
+	// Try load file
+	try {
+		// Load file data
+		const data = fs.readFileSync(filePath, 'utf8');
+		return JSON.parse(data);
+	} catch (error) {
+		return console.log(erro);
+	};
+};
 
 const jsonHandler = {
 	check: check,
