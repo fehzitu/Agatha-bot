@@ -2,7 +2,7 @@ const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
     cooldown: 5,
-	data: new SlashCommandBuilder().setName('transformacao').setDescription('『 😃 』Descubra como é sua transformação'),
+	data: new SlashCommandBuilder().setName('transformação').setDescription('『 😃 』Descubra como é sua transformação'),
 	async execute(interaction) {
 		// Random number between 2 values
 		function randomNumber(min, max) {
