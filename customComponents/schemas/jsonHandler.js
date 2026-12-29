@@ -25,6 +25,7 @@ function check(type, item) {
 	};
 };
 
+// Function to try save an file
 function save(type, item, data) {
 	// Falsy check
 	if (!type || !item) return console.log('Faltando "type" ou "path" no json checker');
@@ -47,6 +48,7 @@ function save(type, item, data) {
 	};
 };
 
+// Function to try load an file
 function load(file) {
 	// Get file path
 	const filePath = path.join(__dirname, `../../${file}.json`);
