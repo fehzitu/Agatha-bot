@@ -59,8 +59,8 @@ module.exports = {
 
 		// Create our custom embed (later)
 		const embed = interaction.client.components.createEmbed({
-			title: `${interaction.user.globalName} deu um beijinho em:`,
-			desc: `**😘 ${member}**`
+			title: '**Tivemos algo inesperado!**',
+			desc: `**${interaction.user.globalName}\nDeu um beijinho em: ${member}\n😘**`
 		})
 		//.setImage(randomGif);
 
