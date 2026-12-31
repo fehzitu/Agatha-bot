@@ -6,7 +6,7 @@ module.exports = {
 		.setName('beijo')
 		.setDescription('『 😃 』Da um beijinho em alguém')
 		.addStringOption(option => option
-			.setName('user')
+			.setName('usuário')
 			.setDescription('Escolha alguém para beijar')
 			.setRequired(true)
 			.setAutocomplete(true)
@@ -43,16 +43,18 @@ module.exports = {
         );
     },
 	async execute(interaction) {
-		// Create our default embed
-		const embed = interaction.client.components.createEmbed('default');
+		// Get the user from autocomplete
+		const userId = interaction.options.getString('usuário');
 
-		// Default row
-		const row = interaction.client.components.createButtonRow('default');
+		// Get user data from discord
+        const member = await interaction.guild.members.fetch(userId);
+
+		// Create our custom embed (later)
+		const embed = interaction.client.components.createEmbed('default');
 
 		// Response
 	    await interaction.reply({
-	    	embeds: [embed],
-	    	components: [row.components]
+	    	embeds: [embed]
 	    });
 	}
 };
