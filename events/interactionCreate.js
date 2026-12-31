@@ -3,6 +3,24 @@ const { Events, MessageFlags, Collection } = require('discord.js');
 module.exports = {
 	name: Events.InteractionCreate,
 	async execute(interaction) {
+		// Autocomplete handler
+		if (interaction.isAutocomplete()) {
+			const command = interaction.client.commands.get(interaction.commandName);
+
+			if (!command?.autocomplete) return;
+
+			try {
+				await command.autocomplete(interaction);
+			} catch (error) {
+				console.error(error);
+
+				if (!interaction.responded) {
+					await interaction.respond([]);
+				};
+            };
+            return;
+        };
+
 	    // Get time to use cooldowns on interactions
 	    const now = Date.now();
 	    const { cooldowns } = interaction.client;
