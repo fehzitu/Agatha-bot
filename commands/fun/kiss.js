@@ -49,12 +49,26 @@ module.exports = {
 		// Get user data from discord
         const member = await interaction.guild.members.fetch(userId);
 
+		// Phrases
+		const phrases = ['que beijinho fofinho deles! 💗', 'um beijinho cheio de carinho!', 'awn, que casalzinho mais fofo! 🥺', 'esse beijinho foi de aquecer o coração!', 'um selinho pra guardar no coração!', 'que beijinho mais delicado!', 'o amor está no ar... 💕', 'um beijinho com gostinho de carinho!', 'dois fofinhos compartilhando amor!', 'que momento mais adorável!', 'um beijinho pra deixar o dia mais bonito!', 'até as estrelas ficaram com inveja desse beijinho!', 'um carinho em forma de beijo!', 'que fofura, gente! 💗', 'um beijinho pequenininho, mas cheio de amor!', 'o mundo ficou um pouquinho mais fofo agora!', 'esse selinho merece um replay!', 'dois corações e um beijinho!', 'que beijinho cheio de ternura!', 'alguém aí está distribuindo fofura!', 'um beijinho tímido, mas muito especial!', 'parece até cena de romance!', 'o cupido deve estar orgulhoso!', 'um beijinho pra demonstrar todo esse carinho!', 'awn, até fiquei com vergonha de olhar! 🙈', 'isso sim é espalhar amor!', 'um beijinho que vale mais que mil palavras!', 'que gracinha esses dois!', 'o amor venceu mais uma vez!', 'um selinho e milhões de sentimentos!'];
+
+        // Get a random array item
+		function randomArrayItem(array) {
+			return array[Math.floor(Math.random() * array.length)];
+		};
+
 		// Create our custom embed (later)
-		const embed = interaction.client.components.createEmbed('default');
+		const embed = interaction.client.components.createEmbed({
+			title: `${interaction.user.globalName} deu um beijinho em:`,
+			desc: `**😘 ${member}**`
+		})
+		//.setImage(randomGif);
 
 		// Response
 	    await interaction.reply({
 	    	embeds: [embed]
 	    });
+
+	    await interaction.followUp(`**😘 ${randomArrayItem(phrases)}**`);
 	}
 };
