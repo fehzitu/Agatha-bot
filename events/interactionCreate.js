@@ -10,6 +10,7 @@ module.exports = {
 			if (!command?.autocomplete) return;
 
 			try {
+				// Try serve interaction
 				await command.autocomplete(interaction);
 			} catch (error) {
 				console.error(error);

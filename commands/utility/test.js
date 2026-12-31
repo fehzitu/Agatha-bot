@@ -1,20 +1,17 @@
-
 const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
     cooldown: 5,
-
     data: new SlashCommandBuilder()
         .setName('beija')
         .setDescription('『 💋 』Beije alguém!')
         .addStringOption(option =>
             option
-                .setName('usuario')
+                .setName('user')
                 .setDescription('Quem você deseja beijar?')
                 .setRequired(true)
                 .setAutocomplete(true)
         ),
-
     async autocomplete(interaction) {
         const focused = interaction.options
             .getFocused()
@@ -39,7 +36,6 @@ module.exports = {
             }))
         );
     },
-
     async execute(interaction) {
         const userId = interaction.options.getString('usuario');
 
