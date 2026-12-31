@@ -69,6 +69,6 @@ module.exports = {
 	    	embeds: [embed]
 	    });
 
-	    await interaction.followUp(`**😘 ${randomArrayItem(phrases)}**`);
+	    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
 	}
 };
