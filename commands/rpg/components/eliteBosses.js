@@ -26,4 +26,12 @@ const fighter = {
 	gif: 'https://cdn.discordapp.com/attachments/1586921144941027508/1586927428712927313/file_000000005330920ebc93e7bdf04e3a93.gif?ex=6b3314d6&is=6b31c356&hm=507aa716f6f97d41c5c500e7f29616d9628fdc5bf6c581be61e097d42e788208&'
 };
 
-console.log(fighter, fire, shadow, water, electric);
+// Final object
+const bosses = {
+	fighter: fighter,
+	fire: fire,
+	shadow: shadow,
+	water: water,
+	electric: electric
+};
+module.expors = { bosses };

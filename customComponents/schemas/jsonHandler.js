@@ -63,6 +63,7 @@ function load(file) {
 	};
 };
 
+// Final object
 const jsonHandler = {
 	check: check,
 	save: save,
