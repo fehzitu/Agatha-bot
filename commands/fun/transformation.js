@@ -36,7 +36,8 @@ module.exports = {
 		embed
 		.setThumbnail(`${interaction.user.displayAvatarURL({extension: 'png', size: 1024})}`)
 		.addFields({
-			name: '**📋 Dados da cobaia:**', value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Mutação:**\n• ${randomArrayItem(transformations)}.\n\n**✨️ Poder:**\n• ${randomArrayItem(powers)}.\n\n**☠️ Características:**\n• ${randomArrayItem(characteristics)}.`
+			name: '**📋 Dados da cobaia:**',
+			value: `• Idade: **${randomNumber(1, 100)} anos**\n• Altura: **${randomNumber(100, 200)} cm**\n\n**👤 Mutação:**\n• ${randomArrayItem(transformations)}.\n\n**✨️ Poder:**\n• ${randomArrayItem(powers)}.\n\n**☠️ Características:**\n• ${randomArrayItem(characteristics)}.`
 		})
 		.setImage(randomArrayItem(monsters))
 		.setFooter({
