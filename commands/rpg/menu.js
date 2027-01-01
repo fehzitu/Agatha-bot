@@ -12,6 +12,7 @@ module.exports = {
 	    	embeds: [embed]
 	    });
 
+	    await interaction.followUp('**Talvez me adicionando ao seu servidor eu possa crescer!**');
 	    await interaction.followUp('**🎮 Rpg em desenvolvimento!**');
 	}
 };
