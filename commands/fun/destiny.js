@@ -19,8 +19,8 @@ module.exports = {
 
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
-			name: '**🎯 Destino calculado!**',
-			value: `**🌍 ${randomArrayItem(phrases)}**`
+			title: '**🎯 Destino calculado!**',
+			desc: `**🌍 ${randomArrayItem(phrases)}**`
 		});
 
 		// Aditional itens to embed
