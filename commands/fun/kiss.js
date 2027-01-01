@@ -1,6 +1,6 @@
 const { SlashCommandBuilder } = require('discord.js');
 
-// Command name and context
+// Command name and emojis
 const commandName = 'beijinho';
 const emoji = {
 	commandEmoji: '😘',
