@@ -1,4 +1,4 @@
-// 5 knights of lore
+// 5 elite bosses
 const fighter = {
 	name: 'Mitsuki',
 	icon: '🥊',
@@ -21,7 +21,7 @@ const fighter = {
 	hp: 25000
 }, electric = {
 	name: 'Hatsu',
-	icon: '🌩',
+	icon: '⚡️',
 	//gif: '',
 	hp: 25000
 };
