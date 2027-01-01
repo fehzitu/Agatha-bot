@@ -1,4 +1,4 @@
-const { SlashCommandBuilder, MessageFlags } = require('discord.js');
+const { SlashCommandBuilder } = require('discord.js');
 
 // Command name and context
 const commandName = 'beijinho';
@@ -58,8 +58,8 @@ module.exports = {
 		// Gifs
 		const gifs = ['https://cdn.discordapp.com/attachments/1588556431232204850/1588556492645339277/tumblr_a13ebd8960beb318ad06f09c72dc9bca_56537a00_500.gif?ex=6b390205&is=6b37b085&hm=d2acd577f2021f3d5becf09e5680de4d12bdfdeddf27c67554ff2c41a4444bb5&', 'https://cdn.discordapp.com/attachments/1588556431232204850/1588557573940838491/139dab5977df4f51acde60af9e5a1f69.gif?ex=6b390307&is=6b37b187&hm=42bb1e4d622abe03483f8faab689129945658636ede675d8b984497c17e4fd7b&', 'https://cdn.discordapp.com/attachments/1588556431232204850/1588556494910005391/love-cheek.gif?ex=6b390206&is=6b37b086&hm=cdefea1f1cc4ec40752bfe908e1705f133d7ae95a47f859332defdcda0eedb8c&', 'https://cdn.discordapp.com/attachments/1588556431232204850/1588556493429678212/surprising-anime-kiss-togashi-yuuta-q5960hphr79b0rwy.gif?ex=6b390205&is=6b37b085&hm=fbaaccbb2f3cd56d6d0de91930bb77f31a1dd826974ebb8e5fb53f98439d1d59&'];
 
-		// Get a random gif
-		const randomGif = gifs[Math.floor(Math.random() * gifs.length)];
+		// Confused gifs
+		const confused = ['https://cdn.discordapp.com/attachments/1588560799561945239/1588568263305076857/confused-anime-konata-izumi-pc71hhzensx04rlm.gif?ex=6b390cfc&is=6b37bb7c&hm=5396e98860d6c444b6e67dfcd6f832b66add2daa80a8b12aec10efd0ed011127&', 'https://cdn.discordapp.com/attachments/1588560799561945239/1588568263863050260/confused-anime-sakura-loading-buff-tt8pr2zlspinjdlv.gif?ex=6b390cfc&is=6b37bb7c&hm=d2313888d163f61b43d9b604cc812bf99e38db8082f681494697e46eb74d8a89&', 'https://cdn.discordapp.com/attachments/1588560799561945239/1588568264324157542/anime-stationary-confused-question-mark-dchpmsjs7luypdv5.gif?ex=6b390cfc&is=6b37bb7c&hm=9437998eb0e219ca0010d538b6d41a9da1dcb824821c241b458989f883a4b293&', 'https://cdn.discordapp.com/attachments/1588560799561945239/1588568265398161459/giphy.gif?ex=6b390cfc&is=6b37bb7c&hm=78afc7477154dff0be8ab0706f7a03f5b2cea5c1a4681cdcf350df4059f677ab&', 'https://cdn.discordapp.com/attachments/1588560799561945239/1588568265909862502/confused-anime-ichigo-kirosaki-bleach-xpknfm4zj720fmwg.gif?ex=6b390cfc&is=6b37bb7c&hm=ea2339fd44bca79009499c51f2803c86625fb804838cabc2d9c56b3d91275872&', 'https://cdn.discordapp.com/attachments/1588560799561945239/1588568266345807953/ichigo-kurosaki-surprised-confused-bleach-anime-g7w82r30eez1wrjj.gif?ex=6b390cfc&is=6b37bb7c&hm=a6895338a63ac6a4cf7b0e001945f321a2b0599947db1f05885c412b57a6c737&'];
 
         // Get a random array item
 		function randomArrayItem(array) {
@@ -71,7 +71,7 @@ module.exports = {
 			title: '**😘 inesperado!**',
 			desc: `**${interaction.user.globalName}\nDeu um ${commandName} em: ${member}**`
 		})
-		.setImage(randomGif);
+		.setImage(randomArrayItem(gifs));
 
 		if (interaction.user.id != member.user.id) {
 			// Response
@@ -81,11 +81,18 @@ module.exports = {
 	
 		    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
 		} else {
+			// Customize our embed
+			embed
+			.setTitle('**🧐 como assim?**')
+			.setDescription(`**${interaction.user.globalName}\nDeu um ${commandName} em si mesmo?**`)
+			.setImage(randomArrayItem(confused));
+
 			// Response to use commando in yourself
-			await interaction.reply({
-				content: 'Beijo a si mesmo? :)',
-				flags: MessageFlags.Ephemeral
-			});
+		    await interaction.reply({
+		    	embeds: [embed]
+		    });
+
+		    await interaction.followUp(`**🤨 A carencia ta num nível extremo em...**`);
 		};
 	}
 };
