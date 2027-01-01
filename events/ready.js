@@ -4,7 +4,7 @@ const { Events, ActivityType } = require('discord.js');
 module.exports = {
     name: Events.ClientReady,
     once: true,
-    execute(client) {
+    async execute(client) {
     	// Creating a custom activity
     	client.user.setActivity(`Cuidando de ${client.guilds.cache.size} servidores 👀\nJogando com ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} pessoas 🎮\nAgatha.gg 💜`, {
             type: ActivityType.Watching
