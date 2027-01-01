@@ -7,7 +7,7 @@ const getCommitCount = async (owner, repo) => {
 
 	// Get response
     if (!response.ok) {
-        return console.log(new Error(`GitHub API error: ${response.status}`));
+        return console.log('\n{ Repositório privado / link inválido }');
     };
 
 	// Get internal link
