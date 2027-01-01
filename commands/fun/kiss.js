@@ -76,7 +76,7 @@ module.exports = {
 		// Create our custom embed (later)
 		const embed = interaction.client.components.createEmbed({
 			title: `**${emoji.commandEmoji} inesperado!**`,
-			desc: `**${interaction.user.globalName}\nDeu um ${commandName} em: ${member}**`
+			desc: `**${interaction.user.globalName}\nTentou dar um ${commandName} em: ${member}**`
 		})
 		.setImage(randomArrayItem(gifs));
 
