@@ -11,7 +11,7 @@ const client = new Client({intents: Object.values(GatewayIntentBits)});
 const { jsonHandler } = require('./customComponents/schemas/jsonHandler.js');
 
 // Importing all discord custom components
-const { componentsRouter } = require('./customComponents/schemas/componentsRouter.js');
+const { componentsRouter } = require('./customComponents/discord/componentsRouter.js');
 
 // Set json custom functions on our bot
 client.jsonHandler = jsonHandler;
