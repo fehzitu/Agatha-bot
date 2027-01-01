@@ -19,15 +19,15 @@ module.exports = {
 
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
-			title: '**🎯 Destino calculado!**',
-			desc: `**🌍 ${randomArrayItem(phrases)}**`
+			title: '**🔮 Vidente: Agatha**',
+			desc: `**🎯 Cliente: ${interaction.user.globalName}**`
 		});
 
 		// Aditional itens to embed
 		embed
-		.setThumbnail(`${interaction.user.displayAvatarURL({extension: 'png', size: 1024})}`)
+		.setImage(`${interaction.user.displayAvatarURL({extension: 'png', size: 1024})}`)
 		.setFooter({
-			text: 'Agatha Destiny Info Center ©',
+			text: 'Agatha Destiny Center ©',
 			iconURL: 'https://cdn.discordapp.com/attachments/1582574834481631362/1588703073092509849/read.gif?ex=6b398a89&is=6b383909&hm=9fcbf845b3246ed2bac09feae399744394610e56971e5d9de7fbd94cbef6fb07&'
 		});
 
@@ -36,6 +36,6 @@ module.exports = {
 	    	embeds: [embed]
 	    });
 
-	    await interaction.followUp(`**🧐 E agora ${interaction.user.globalName}? Como vai ser?**`);
+	    await interaction.followUp(`**✅️ Resultado:\n||{ 🧐 ${randomArrayItem(phrases)} }||**`);
 	}
 };
