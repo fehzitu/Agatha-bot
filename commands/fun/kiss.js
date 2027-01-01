@@ -84,7 +84,7 @@ module.exports = {
 			// Customize our embed
 			embed
 			.setTitle(`**😒 ${interaction.user.globalName}\nDeu um ${commandName} em mim?**`)
-			.setDescription('**Credoooooooooooo, não quero**')
+			.setDescription('**Credoooooooooooooooooo, não quero**')
 			.setImage('https://cdn.discordapp.com/attachments/1586904604497674311/1588576260097970176/schoolgirl-anime.gif?ex=6b39146e&is=6b37c2ee&hm=00297720fdec4ad44c5482339bfc655ce56094440450130eadcd495bcdf12b03&');
 
 			// Response to use Agatha as a target
