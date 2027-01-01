@@ -2,6 +2,13 @@ const { SlashCommandBuilder } = require('discord.js');
 
 // Command name and context
 const commandName = 'beijinho';
+const emoji = {
+	commandEmoji: '😘',
+	commandEmoji2: '😚',
+	agathaPhrase: `**🤢 eu não quero ${commandName} seu, obrigada!**`,
+	agathaGif: 'https://cdn.discordapp.com/attachments/1586904604497674311/1588576260097970176/schoolgirl-anime.gif?ex=6b39146e&is=6b37c2ee&hm=00297720fdec4ad44c5482339bfc655ce56094440450130eadcd495bcdf12b03&',
+	selfPhrase: '**🤨 A carencia ta num nível extremo em...**'
+};
 
 module.exports = {
     cooldown: 5,
@@ -68,7 +75,7 @@ module.exports = {
 
 		// Create our custom embed (later)
 		const embed = interaction.client.components.createEmbed({
-			title: '**😘 inesperado!**',
+			title: `**${emoji.commandEmoji} inesperado!**`,
 			desc: `**${interaction.user.globalName}\nDeu um ${commandName} em: ${member}**`
 		})
 		.setImage(randomArrayItem(gifs));
@@ -79,20 +86,20 @@ module.exports = {
 		    	embeds: [embed]
 		    });
 	
-		    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
-		} else if (member.user.id == '1558343046934827042') {
+		    await interaction.followUp(`**${emoji.commandEmoji2} ${randomArrayItem(phrases)}**`);
+		} else if (member.user.id == interaction.client.id) {
 			// Customize our embed
 			embed
 			.setTitle(`**😒 ${interaction.user.globalName}\nDeu um ${commandName} em mim?**`)
 			.setDescription('**Credoooooooooooooooooo, não quero**')
-			.setImage('https://cdn.discordapp.com/attachments/1586904604497674311/1588576260097970176/schoolgirl-anime.gif?ex=6b39146e&is=6b37c2ee&hm=00297720fdec4ad44c5482339bfc655ce56094440450130eadcd495bcdf12b03&');
+			.setImage(emoji.agathaGif);
 
 			// Response to use Agatha as a target
 		    await interaction.reply({
 		    	embeds: [embed]
 		    });
 
-		    await interaction.followUp(`**🤢 eu não quero ${commandName} seu, obrigada!**`);
+		    await interaction.followUp(emoji.agathaPhrase);
 		} else {
 			// Customize our embed
 			embed
@@ -105,7 +112,7 @@ module.exports = {
 		    	embeds: [embed]
 		    });
 
-		    await interaction.followUp('**🤨 A carencia ta num nível extremo em...**');
+		    await interaction.followUp(emoji.selfPhrase);
 		};
 	}
 };
