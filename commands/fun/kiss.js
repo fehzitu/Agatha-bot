@@ -73,13 +73,26 @@ module.exports = {
 		})
 		.setImage(randomArrayItem(gifs));
 
-		if (interaction.user.id != member.user.id) {
+		if (interaction.user.id != member.user.id && member.user.id != '1558343046934827042') {
 			// Response
 		    await interaction.reply({
 		    	embeds: [embed]
 		    });
 	
 		    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
+		} else if (member.user.id == '1558343046934827042') {
+			// Customize our embed
+			embed
+			.setTitle(`**😒 ${interaction.user.globalName}\nDeu um ${commandName} em mim?**`)
+			.setDescription('**Credoooooooooooo, não quero**')
+			.setImage('https://cdn.discordapp.com/attachments/1586904604497674311/1588576260097970176/schoolgirl-anime.gif?ex=6b39146e&is=6b37c2ee&hm=00297720fdec4ad44c5482339bfc655ce56094440450130eadcd495bcdf12b03&');
+
+			// Response to use Agatha as a target
+		    await interaction.reply({
+		    	embeds: [embed]
+		    });
+
+		    await interaction.followUp(`**🤢 eu não quero ${commandName} seu, obrigada!**`);
 		} else {
 			// Customize our embed
 			embed
@@ -87,12 +100,12 @@ module.exports = {
 			.setDescription(`**${interaction.user.globalName}\nDeu um ${commandName} em si mesmo?**`)
 			.setImage(randomArrayItem(confused));
 
-			// Response to use commando in yourself
+			// Response to use yourself as a target
 		    await interaction.reply({
 		    	embeds: [embed]
 		    });
 
-		    await interaction.followUp(`**🤨 A carencia ta num nível extremo em...**`);
+		    await interaction.followUp('**🤨 A carencia ta num nível extremo em...**');
 		};
 	}
 };
