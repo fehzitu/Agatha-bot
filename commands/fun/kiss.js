@@ -1,4 +1,4 @@
-const { SlashCommandBuilder } = require('discord.js');
+const { SlashCommandBuilder, MessageFlags } = require('discord.js');
 
 // Command name and context
 const commandName = 'beijinho';
@@ -73,11 +73,19 @@ module.exports = {
 		})
 		.setImage(randomGif);
 
-		// Response
-	    await interaction.reply({
-	    	embeds: [embed]
-	    });
-
-	    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
+		if (interaction.user.id != member.user.id) {
+			// Response
+		    await interaction.reply({
+		    	embeds: [embed]
+		    });
+	
+		    await interaction.followUp(`**😚 ${randomArrayItem(phrases)}**`);
+		} else {
+			// Response to use commando in yourself
+			await interaction.reply({
+				content: 'Beijo a si mesmo? :)',
+				flags: MessageFlags.Ephemeral
+			});
+		};
 	}
 };
