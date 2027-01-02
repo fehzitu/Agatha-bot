@@ -34,11 +34,6 @@ module.exports = {
 
 		// Aditional itens to embed
 		embed
-		.setAuthor({
-			name: 'Agatha.gg',
-			iconURL: 'https://cdn.discordapp.com/attachments/1582574834481631362/1582576068462907493/game-controller.png?ex=6b234051&is=6b21eed1&hm=c689571d2ca788bb0255db08e12c7dfee912b27d67ab61d008e8827af1699629&',
-			url: 'https://discord.com/oauth2/authorize?client_id=1558343046934827042'
-		})
 		.setImage(randomGif);
 
 		// Response
